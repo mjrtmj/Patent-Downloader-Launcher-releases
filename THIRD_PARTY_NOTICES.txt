@@ -1,0 +1,37 @@
+第三方軟體聲明（THIRD-PARTY NOTICES）
+
+本軟體發佈包內含下列第三方軟體或其執行時期元件，各依其原授權條款散布：
+
+1. Python
+   Copyright (c) Python Software Foundation
+   授權：PSF License Agreement
+   https://docs.python.org/3/license.html
+
+2. Tcl/Tk（tkinter 圖形介面之底層）
+   Copyright (c) the Tcl Core Team and contributors
+   授權：Tcl/Tk License（BSD 式）
+   https://www.tcl.tk/software/tcltk/license.html
+
+3. PyInstaller（打包工具；發佈包內含其 bootloader）
+   Copyright (c) PyInstaller Development Team
+   授權：GPL 2.0 with a special exception which allows to use PyInstaller
+   to build and distribute non-free programs (including commercial ones)
+   https://github.com/pyinstaller/pyinstaller/blob/develop/COPYING.txt
+
+4. OpenSSL（Python 的 HTTPS 連線元件：libssl、libcrypto）
+   Copyright (c) The OpenSSL Project Authors
+   授權：Apache License 2.0
+   https://www.openssl.org/source/license.html
+
+5. libffi（Python ctypes 之底層）
+   Copyright (c) Anthony Green, Red Hat, Inc and others
+   授權：MIT License
+   https://github.com/libffi/libffi/blob/master/LICENSE
+
+6. Microsoft Visual C++ Runtime／Universal C Runtime（vcruntime140、ucrtbase、api-ms-win-*）
+   Copyright (c) Microsoft Corporation
+   依 Microsoft 可再散布元件授權條款隨 Python 執行環境散布
+
+本軟體未使用其他第三方 Python 套件。
+以上授權全文可循各連結取得；如發佈包內漏列任何應聲明之元件，
+請回報以便更正。

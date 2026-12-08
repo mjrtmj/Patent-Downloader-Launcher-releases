@@ -1,0 +1,11 @@
+Copyright (c) 2026 Evan Tsai. All rights reserved.
+
+本軟體（專利下載器啟動器 / Patent Downloader Launcher）及其原始碼、文件為著作權人所有。
+未經著作權人書面同意，不得複製、修改、散布、公開傳輸、再授權或用於商業目的。
+
+This software and its source code are proprietary. No permission is granted
+to copy, modify, distribute, or sublicense without prior written consent of
+the copyright holder.
+
+────────────────────────────────────────
+本軟體內含之第三方元件見 THIRD_PARTY_NOTICES.txt。
